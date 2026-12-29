@@ -1,0 +1,900 @@
+{
+  "source": "CAR KEY REPAIR SECRET BOOK - 车匙会 internal materials",
+  "printed_pages": "1-520",
+  "missing_printed_pages": [
+    162,
+    176
+  ],
+  "front_matter": [
+    {
+      "id": "intro",
+      "title_en": "The First Thing Said",
+      "title_ar": "أول ما يقال: اسمع، اسأل، انظر"
+    },
+    {
+      "id": "resistor",
+      "title_en": "Resistor",
+      "title_ar": "المقاومة"
+    },
+    {
+      "id": "inductance",
+      "title_en": "Inductance",
+      "title_ar": "المحاثة"
+    },
+    {
+      "id": "capacitor",
+      "title_en": "Capacitor",
+      "title_ar": "المكثف"
+    },
+    {
+      "id": "water_damage",
+      "title_en": "Water Damage & Corrosion Method",
+      "title_ar": "طريقة إصلاح ضرر الماء والتآكل"
+    },
+    {
+      "id": "toc",
+      "title_en": "Table of Contents",
+      "title_ar": "الفهرس"
+    }
+  ],
+  "references": [
+    {
+      "id": "button_table",
+      "title_en": "Button Comparison Table",
+      "title_ar": "جدول مقارنة الأزرار",
+      "printed_page": 519
+    },
+    {
+      "id": "inductor_ref",
+      "title_en": "3D Inductance & Resistance Reference",
+      "title_ar": "مرجع مقاومات الملفات ثلاثية الأبعاد",
+      "printed_page": 520
+    }
+  ],
+  "brands": [
+    {
+      "name_en": "Alfa Romeo",
+      "name_ar": "ألفا روميو",
+      "page_start": 1,
+      "page_end": 1,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Aston Martin",
+      "name_ar": "أستون مارتن",
+      "page_start": 2,
+      "page_end": 4,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Aiways",
+      "name_ar": "أيويز",
+      "page_start": 5,
+      "page_end": 5,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Audi",
+      "name_ar": "أودي",
+      "page_start": 6,
+      "page_end": 14,
+      "pages": 9,
+      "missing_pages": []
+    },
+    {
+      "name_en": "BMW",
+      "name_ar": "بي إم دبليو",
+      "page_start": 15,
+      "page_end": 33,
+      "pages": 19,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Mercedes-Benz",
+      "name_ar": "مرسيدس بنز",
+      "page_start": 34,
+      "page_end": 44,
+      "pages": 11,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Borgward",
+      "name_ar": "بورغوارد",
+      "page_start": 45,
+      "page_end": 45,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Baojun",
+      "name_ar": "باوجون",
+      "page_start": 46,
+      "page_end": 48,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Porsche",
+      "name_ar": "بورش",
+      "page_start": 49,
+      "page_end": 53,
+      "pages": 5,
+      "missing_pages": []
+    },
+    {
+      "name_en": "BAIC",
+      "name_ar": "بايك",
+      "page_start": 54,
+      "page_end": 60,
+      "pages": 7,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Bestune",
+      "name_ar": "بيستون",
+      "page_start": 61,
+      "page_end": 63,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Honda",
+      "name_ar": "هوندا",
+      "page_start": 64,
+      "page_end": 73,
+      "pages": 10,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Bisu",
+      "name_ar": "بيسو",
+      "page_start": 74,
+      "page_end": 74,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Bentley",
+      "name_ar": "بنتلي",
+      "page_start": 75,
+      "page_end": 79,
+      "pages": 5,
+      "missing_pages": []
+    },
+    {
+      "name_en": "BYD",
+      "name_ar": "بي واي دي",
+      "page_start": 80,
+      "page_end": 93,
+      "pages": 14,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Buick",
+      "name_ar": "بويك",
+      "page_start": 94,
+      "page_end": 104,
+      "pages": 11,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Peugeot",
+      "name_ar": "بيجو",
+      "page_start": 105,
+      "page_end": 107,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Yema",
+      "name_ar": "ييما",
+      "page_start": 108,
+      "page_end": 108,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "ChangAn",
+      "name_ar": "تشانغان",
+      "page_start": 109,
+      "page_end": 121,
+      "pages": 13,
+      "missing_pages": []
+    },
+    {
+      "name_en": "ChangHe",
+      "name_ar": "تشانغهي",
+      "page_start": 122,
+      "page_end": 123,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "GWM",
+      "name_ar": "جي دبليو إم",
+      "page_start": 124,
+      "page_end": 140,
+      "pages": 17,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Trumpchi",
+      "name_ar": "ترامبشي",
+      "page_start": 141,
+      "page_end": 146,
+      "pages": 6,
+      "missing_pages": []
+    },
+    {
+      "name_en": "DS",
+      "name_ar": "دي إس",
+      "page_start": 147,
+      "page_end": 148,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Volkswagen",
+      "name_ar": "فولكس فاغن",
+      "page_start": 149,
+      "page_end": 167,
+      "pages": 18,
+      "missing_pages": [
+        162
+      ]
+    },
+    {
+      "name_en": "DFAC",
+      "name_ar": "دي إف إيه سي",
+      "page_start": 168,
+      "page_end": 181,
+      "pages": 13,
+      "missing_pages": [
+        176
+      ]
+    },
+    {
+      "name_en": "Dodge",
+      "name_ar": "دودج",
+      "page_start": 182,
+      "page_end": 187,
+      "pages": 6,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Soueast",
+      "name_ar": "ساوإيست",
+      "page_start": 188,
+      "page_end": 194,
+      "pages": 7,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Toyota",
+      "name_ar": "تويوتا",
+      "page_start": 195,
+      "page_end": 222,
+      "pages": 28,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Ferrari",
+      "name_ar": "فيراري",
+      "page_start": 223,
+      "page_end": 224,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Fiat",
+      "name_ar": "فيات",
+      "page_start": 225,
+      "page_end": 226,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Ford",
+      "name_ar": "فورد",
+      "page_start": 227,
+      "page_end": 236,
+      "pages": 10,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Qoros",
+      "name_ar": "كوروس",
+      "page_start": 237,
+      "page_end": 238,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Zedriv",
+      "name_ar": "زيدريف",
+      "page_start": 239,
+      "page_end": 239,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Haima",
+      "name_ar": "هايما",
+      "page_start": 240,
+      "page_end": 241,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Hanteng",
+      "name_ar": "هانتنغ",
+      "page_start": 242,
+      "page_end": 242,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Hawtai",
+      "name_ar": "هاوطاي",
+      "page_start": 243,
+      "page_end": 243,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "HongXing",
+      "name_ar": "هونغشينغ",
+      "page_start": 244,
+      "page_end": 244,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "HongQi",
+      "name_ar": "هونغتشي",
+      "page_start": 245,
+      "page_end": 249,
+      "pages": 5,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Harley",
+      "name_ar": "هارلي",
+      "page_start": 250,
+      "page_end": 250,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Aftermarket Push-to-Start",
+      "name_ar": "مفاتيح ذكية بديلة (تشغيل بزر)",
+      "page_start": 251,
+      "page_end": 276,
+      "pages": 26,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Holden",
+      "name_ar": "هولدن",
+      "page_start": 277,
+      "page_end": 277,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Geely",
+      "name_ar": "جيلي",
+      "page_start": 278,
+      "page_end": 291,
+      "pages": 14,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Jeep",
+      "name_ar": "جيب",
+      "page_start": 292,
+      "page_end": 297,
+      "pages": 6,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Brilliance",
+      "name_ar": "بريليانس",
+      "page_start": 298,
+      "page_end": 298,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Genesis",
+      "name_ar": "جينيسيس",
+      "page_start": 299,
+      "page_end": 299,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Gonow",
+      "name_ar": "غونو",
+      "page_start": 300,
+      "page_end": 300,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Jetour",
+      "name_ar": "جيتور",
+      "page_start": 301,
+      "page_end": 304,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "JAC",
+      "name_ar": "جاك",
+      "page_start": 305,
+      "page_end": 309,
+      "pages": 5,
+      "missing_pages": []
+    },
+    {
+      "name_en": "JMC",
+      "name_ar": "جي إم سي",
+      "page_start": 310,
+      "page_end": 312,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Jaguar",
+      "name_ar": "جاغوار",
+      "page_start": 313,
+      "page_end": 314,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Traum",
+      "name_ar": "تراوم",
+      "page_start": 315,
+      "page_end": 315,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Cadillac",
+      "name_ar": "كاديلاك",
+      "page_start": 316,
+      "page_end": 323,
+      "pages": 8,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Chrysler",
+      "name_ar": "كرايسلر",
+      "page_start": 324,
+      "page_end": 326,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Lamborghini",
+      "name_ar": "لامبورغيني",
+      "page_start": 327,
+      "page_end": 329,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Rolls-Royce",
+      "name_ar": "رولز رويس",
+      "page_start": 330,
+      "page_end": 333,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Lincoln",
+      "name_ar": "لينكولن",
+      "page_start": 334,
+      "page_end": 337,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Land Rover",
+      "name_ar": "لاند روفر",
+      "page_start": 338,
+      "page_end": 341,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Voyah",
+      "name_ar": "فوياه",
+      "page_start": 342,
+      "page_end": 344,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Lexus",
+      "name_ar": "لكزس",
+      "page_start": 345,
+      "page_end": 353,
+      "pages": 9,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Renault",
+      "name_ar": "رينو",
+      "page_start": 354,
+      "page_end": 358,
+      "pages": 5,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Landwind",
+      "name_ar": "لاندويند",
+      "page_start": 359,
+      "page_end": 360,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Lifan",
+      "name_ar": "ليفان",
+      "page_start": 361,
+      "page_end": 362,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Suzuki",
+      "name_ar": "سوزوكي",
+      "page_start": 363,
+      "page_end": 366,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Lynk & Co",
+      "name_ar": "لينك آند كو",
+      "page_start": 367,
+      "page_end": 368,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Leapmotor",
+      "name_ar": "ليب موتور",
+      "page_start": 369,
+      "page_end": 370,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "McLaren",
+      "name_ar": "مكلارين",
+      "page_start": 371,
+      "page_end": 371,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Mazda",
+      "name_ar": "مازدا",
+      "page_start": 372,
+      "page_end": 379,
+      "pages": 8,
+      "missing_pages": []
+    },
+    {
+      "name_en": "MG",
+      "name_ar": "إم جي",
+      "page_start": 380,
+      "page_end": 382,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Maserati",
+      "name_ar": "مازيراتي",
+      "page_start": 383,
+      "page_end": 383,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Luxgen",
+      "name_ar": "لوكسجن",
+      "page_start": 384,
+      "page_end": 387,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Neta",
+      "name_ar": "نيتا",
+      "page_start": 388,
+      "page_end": 388,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Nissan",
+      "name_ar": "نيسان",
+      "page_start": 389,
+      "page_end": 399,
+      "pages": 11,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Opel",
+      "name_ar": "أوبل",
+      "page_start": 400,
+      "page_end": 401,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Acura",
+      "name_ar": "أكورا",
+      "page_start": 402,
+      "page_end": 402,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Chery",
+      "name_ar": "شيري",
+      "page_start": 403,
+      "page_end": 416,
+      "pages": 14,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Venucia",
+      "name_ar": "فينوسيا",
+      "page_start": 417,
+      "page_end": 418,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Kia",
+      "name_ar": "كيا",
+      "page_start": 419,
+      "page_end": 429,
+      "pages": 11,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Roewe",
+      "name_ar": "رويوي",
+      "page_start": 430,
+      "page_end": 432,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Saab",
+      "name_ar": "ساب",
+      "page_start": 433,
+      "page_end": 433,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Mitsubishi",
+      "name_ar": "ميتسوبيشي",
+      "page_start": 434,
+      "page_end": 436,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "SWM",
+      "name_ar": "إس دبليو إم",
+      "page_start": 437,
+      "page_end": 437,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Maxus",
+      "name_ar": "ماكسوس",
+      "page_start": 438,
+      "page_end": 438,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Smart",
+      "name_ar": "سمارت",
+      "page_start": 439,
+      "page_end": 439,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Subaru",
+      "name_ar": "سوبارو",
+      "page_start": 440,
+      "page_end": 443,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "SsangYong",
+      "name_ar": "سانغ يونغ",
+      "page_start": 444,
+      "page_end": 445,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Denza",
+      "name_ar": "دينزا",
+      "page_start": 446,
+      "page_end": 447,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Tesla",
+      "name_ar": "تسلا",
+      "page_start": 448,
+      "page_end": 451,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Enovate",
+      "name_ar": "إينوفيت",
+      "page_start": 452,
+      "page_end": 452,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Tata",
+      "name_ar": "تاتا",
+      "page_start": 453,
+      "page_end": 454,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "WM",
+      "name_ar": "دبليو إم",
+      "page_start": 455,
+      "page_end": 456,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "NIO",
+      "name_ar": "نيو",
+      "page_start": 457,
+      "page_end": 457,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Volvo",
+      "name_ar": "فولفو",
+      "page_start": 458,
+      "page_end": 464,
+      "pages": 7,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Aito",
+      "name_ar": "آيتو",
+      "page_start": 465,
+      "page_end": 465,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Vauxhall",
+      "name_ar": "فوكسهول",
+      "page_start": 466,
+      "page_end": 466,
+      "pages": 1,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Wuling",
+      "name_ar": "وولينغ",
+      "page_start": 467,
+      "page_end": 468,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Xpeng",
+      "name_ar": "إكس بنغ",
+      "page_start": 469,
+      "page_end": 471,
+      "pages": 3,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Hyundai",
+      "name_ar": "هيونداي",
+      "page_start": 472,
+      "page_end": 489,
+      "pages": 18,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Chevrolet",
+      "name_ar": "شيفروليه",
+      "page_start": 490,
+      "page_end": 493,
+      "pages": 4,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Citroen",
+      "name_ar": "سيتروين",
+      "page_start": 494,
+      "page_end": 495,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "ChangAn CA",
+      "name_ar": "تشانغان CA",
+      "page_start": 496,
+      "page_end": 500,
+      "pages": 5,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Infiniti",
+      "name_ar": "إنفينيتي",
+      "page_start": 501,
+      "page_end": 505,
+      "pages": 5,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Brilliance Z",
+      "name_ar": "بريليانس Z",
+      "page_start": 506,
+      "page_end": 507,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "ZhiDou",
+      "name_ar": "تشيدو",
+      "page_start": 508,
+      "page_end": 509,
+      "pages": 2,
+      "missing_pages": []
+    },
+    {
+      "name_en": "Zotye",
+      "name_ar": "زوتي",
+      "page_start": 510,
+      "page_end": 517,
+      "pages": 8,
+      "missing_pages": []
+    },
+    {
+      "name_en": "CNHTC",
+      "name_ar": "سي إن إتش تي سي",
+      "page_start": 518,
+      "page_end": 518,
+      "pages": 1,
+      "missing_pages": []
+    }
+  ]
+}
