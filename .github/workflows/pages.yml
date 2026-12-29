@@ -35,6 +35,21 @@ jobs:
           git commit -m "Add schematic images, logos, fonts and icon"
           git push
 
+      - name: Restore original-resolution schematics if missing
+        if: ${{ hashFiles('assets/pages/hires/*.webp') == '' }}
+        run: |
+          curl -fL "https://muse.ai/files/1454864251038387/42239866135612090/g3pnsk0ckelupnrig3wgcrcd/hires-part-00" -o /tmp/hires-part-00
+          curl -fL "https://muse.ai/files/1454864251038387/1121639194265648/ri1zv2wzuwct5igijg7a6bxe/hires-part-01" -o /tmp/hires-part-01
+          curl -fL "https://muse.ai/files/1454864251038387/1734567218247590/nnn6mapxmz39jjs5plrcq20f/hires-part-02" -o /tmp/hires-part-02
+          curl -fL "https://muse.ai/files/1454864251038387/1675202000492131/u72uekg51p77odj6g2nlx44b/hires-part-03" -o /tmp/hires-part-03
+          cat /tmp/hires-part-00 /tmp/hires-part-01 /tmp/hires-part-02 /tmp/hires-part-03 > /tmp/hires.zip
+          unzip -q -o /tmp/hires.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pages/hires assets/master-key-fob.png
+          git commit -m "Add original-resolution schematic images"
+          git push
+
       - name: Stage site
         run: |
           mkdir -p _site
